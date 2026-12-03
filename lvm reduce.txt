@@ -1,0 +1,12 @@
+1. umount the file system
+   #umount /mount point
+2. run fsck on the filesystem
+   #fsck -y <lv_path>
+       (or)
+   #e2fsck -f <lv_path>
+3. redusing the filesystem size
+   #resize2fs <lv_path> -<size>
+4. reduce logical volume
+   #lvreduce -L <lv_path> -<size>
+5. after redusing lv resize2fs
+   #resize2fs <lv_path>
