@@ -11,7 +11,8 @@ jobs:
 
     steps:
       - name: checkout repo
-        uses: action/checkout@v4
+        uses: actions/checkout@v7
+
       - name: sample linux command
         run: echo "this is a sample file in workflow"
         
