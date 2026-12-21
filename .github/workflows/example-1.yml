@@ -1,4 +1,4 @@
-name: sample_workflow
+name: test_workflow
 
 on:
   push: 
