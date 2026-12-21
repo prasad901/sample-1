@@ -7,7 +7,7 @@ on:
 
 jobs:
   sample:
-    runs-on: linux-vm
+    runs-on: ubuntu-latest
 
     steps:
       - name: checkout repo
