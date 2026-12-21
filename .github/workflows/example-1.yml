@@ -1,0 +1,18 @@
+name: sample_workflow
+
+on:
+  push: 
+    branches:
+      - master-1
+
+jobs:
+  sample:
+    runs-on: linux-vm
+
+    steps:
+      - name: checkout repo
+        uses: actions/checkout@v7
+
+      - name: sample linux command
+        run: echo "this is a sample file in workflow"
+        
